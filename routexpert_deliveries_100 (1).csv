@@ -1,0 +1,101 @@
+delivery_id,customer_name,address,city,latitude,longitude,order_value,priority,service_time_min,weight_kg
+D001,Anitha Kumar,"18, 2nd Main Rd",Coimbatore,11.031865,76.969918,962,MEDIUM,18,1.6
+D002,Rajesh Iyer,"26, Church St",Coimbatore,11.027086,77.019425,3686,HIGH,19,20.8
+D003,Arun Pillai,"20, Gandhi St",Coimbatore,11.05117,77.007444,3007,HIGH,7,13.6
+D004,Manoj Patel,"59, Church St",Coimbatore,11.071232,77.015695,1272,MEDIUM,7,19.5
+D005,Malathi Selvam,"6, Gandhi St",Coimbatore,10.991238,77.048273,2620,HIGH,12,30.4
+D006,Balaji Gounder,"48, Market St",Coimbatore,11.070171,77.040837,1966,LOW,13,24.7
+D007,Ravi Patel,"32, Anna Nagar",Coimbatore,11.01216,77.020546,4036,MEDIUM,13,34.6
+D008,Geetha Iyer,"100, 1st Cross St",Coimbatore,11.030954,76.979486,2126,HIGH,15,14.3
+D009,Rajesh Das,"84, School Lane",Coimbatore,11.033022,77.024035,3491,LOW,19,5.4
+D010,Senthil Verma,"55, MG Road",Coimbatore,11.000624,77.020952,3521,MEDIUM,12,34.9
+D011,Ramesh Reddy,"15, Anna Nagar",Coimbatore,10.993455,77.009754,1560,LOW,18,21.1
+D012,Dinesh Patel,"71, 1st Cross St",Coimbatore,11.075938,77.043466,1188,LOW,22,26.4
+D013,Saranya Devi,"1, Nehru Rd",Coimbatore,11.050696,77.074531,4350,HIGH,21,32.0
+D014,Ganesh Sharma,"98, Anna Nagar",Coimbatore,11.081744,76.984445,254,MEDIUM,15,17.4
+D015,Revathi Subramaniam,"73, 2nd Main Rd",Coimbatore,11.007831,76.948854,951,LOW,20,28.7
+D016,Naveen Murthy,"71, Anna Nagar",Coimbatore,11.048054,77.079605,2421,MEDIUM,24,15.1
+D017,Naveen Nair,"86, Market St",Coimbatore,10.996407,76.965384,3838,MEDIUM,19,4.7
+D018,Ravi Pandian,"76, Gandhi St",Coimbatore,11.015337,76.953863,308,HIGH,25,2.5
+D019,Karthik Pandian,"86, School Lane",Coimbatore,11.020134,77.022808,2005,MEDIUM,9,25.5
+D020,Praveen Das,"104, Temple Rd",Coimbatore,11.039563,76.942554,1809,HIGH,8,23.2
+D021,Nisha Murugan,"87, 2nd Main Rd",Coimbatore,11.074472,77.026665,746,MEDIUM,15,28.1
+D022,Senthil Nair,"55, Anna Nagar",Coimbatore,11.007043,76.952178,2531,MEDIUM,12,30.7
+D023,Ashok Verma,"70, 1st Cross St",Coimbatore,11.020567,77.029434,1014,HIGH,10,14.5
+D024,Rajesh Nadar,"1, Temple Rd",Coimbatore,10.991439,76.967634,2422,MEDIUM,14,15.1
+D025,Geetha Reddy,"8, MG Road",Coimbatore,11.037477,76.943747,749,LOW,15,2.5
+D026,Harish Sharma,"8, Church St",Coimbatore,11.06271,76.973498,906,HIGH,7,21.0
+D027,Senthil Nadar,"32, MG Road",Coimbatore,11.003918,77.026245,575,MEDIUM,7,15.0
+D028,Praveen Sharma,"86, Market St",Coimbatore,11.053062,76.969172,2205,MEDIUM,17,5.0
+D029,Ganesh Gounder,"10, 1st Cross St",Coimbatore,11.025059,76.97803,4004,MEDIUM,23,34.9
+D030,Naveen Nair,"45, 2nd Main Rd",Coimbatore,11.027094,77.021119,2251,MEDIUM,14,5.9
+D031,Naveen Subramaniam,"84, Church St",Coimbatore,10.991787,77.052796,314,LOW,22,10.8
+D032,Suresh Murthy,"96, Church St",Coimbatore,11.006231,77.026235,1523,MEDIUM,14,21.4
+D033,Saranya Nair,"65, School Lane",Coimbatore,11.053,77.058647,2307,HIGH,7,22.4
+D034,Balaji Rajan,"82, Nehru Rd",Coimbatore,10.982057,77.049338,1573,LOW,19,19.5
+D035,Geetha Kumar,"89, Anna Nagar",Coimbatore,11.01679,77.131621,545,MEDIUM,23,19.6
+D036,Vijay Rajan,"102, 1st Cross St",Coimbatore,11.019932,77.130884,3181,HIGH,12,23.5
+D037,Geetha Murugan,"119, Gandhi St",Coimbatore,11.082581,77.026992,1581,HIGH,18,1.4
+D038,Saranya Murugan,"104, Gandhi St",Coimbatore,11.047836,76.952825,2435,HIGH,8,13.7
+D039,Harish Iyer,"45, Nehru Rd",Coimbatore,11.012693,76.965695,2114,HIGH,5,23.3
+D040,Saranya Krishnan,"36, Market St",Coimbatore,11.07383,77.05047,4423,MEDIUM,22,11.9
+D041,Anitha Krishnan,"34, 1st Cross St",Coimbatore,10.996857,76.965401,1138,MEDIUM,18,12.4
+D042,Vignesh Murugan,"50, MG Road",Coimbatore,11.049699,77.010183,1807,MEDIUM,6,25.0
+D043,Sindhu Verma,"95, Gandhi St",Coimbatore,11.00499,76.965044,3233,MEDIUM,7,33.2
+D044,Saranya Patel,"93, Nehru Rd",Coimbatore,11.057023,76.936568,4404,MEDIUM,18,11.8
+D045,Uma Verma,"49, Anna Nagar",Coimbatore,11.044037,77.051727,2715,MEDIUM,22,29.3
+D046,Uma Nair,"84, Market St",Coimbatore,10.972878,76.95128,4059,MEDIUM,19,23.8
+D047,Harish Pillai,"85, MG Road",Coimbatore,11.000542,77.031541,2995,HIGH,12,23.7
+D048,Deepa Murthy,"61, MG Road",Coimbatore,11.015391,76.948917,846,MEDIUM,18,31.1
+D049,Deepa Nadar,"84, 1st Cross St",Coimbatore,11.05591,76.968904,1123,MEDIUM,12,6.6
+D050,Sindhu Gounder,"109, 2nd Main Rd",Coimbatore,11.042803,77.048987,3989,HIGH,19,23.5
+D051,Aravind Pandian,"79, Church St",Coimbatore,10.977201,76.931263,3745,MEDIUM,19,31.5
+D052,Harish Gounder,"82, Nehru Rd",Coimbatore,11.039147,76.942956,4219,LOW,12,10.0
+D053,Uma Iyer,"70, 2nd Main Rd",Coimbatore,11.023347,77.024115,1383,HIGH,12,13.7
+D054,Rajesh Raj,"60, Temple Rd",Coimbatore,10.998638,77.014294,760,HIGH,18,13.9
+D055,Sujatha Kumar,"49, School Lane",Coimbatore,11.059708,77.08425,298,MEDIUM,14,26.5
+D056,Selvam Verma,"78, Gandhi St",Coimbatore,11.08396,76.990738,4249,HIGH,13,15.5
+D057,Dinesh Pandian,"93, Anna Nagar",Coimbatore,11.004702,76.96277,4078,HIGH,24,18.9
+D058,Pooja Das,"83, Temple Rd",Coimbatore,11.06103,76.923434,1361,MEDIUM,10,2.2
+D059,Vignesh Nair,"113, Temple Rd",Coimbatore,11.067275,77.0404,2529,MEDIUM,13,29.3
+D060,Priya Verma,"29, 2nd Main Rd",Coimbatore,10.977833,76.980231,579,HIGH,12,7.4
+D061,Malathi Murthy,"15, MG Road",Coimbatore,10.997817,76.957577,2035,MEDIUM,13,27.0
+D062,Aravind Patel,"100, Anna Nagar",Coimbatore,11.00242,76.958494,2798,HIGH,23,1.4
+D063,Praveen Nadar,"10, MG Road",Coimbatore,10.972346,76.95344,2239,HIGH,14,29.8
+D064,Anitha Das,"55, Market St",Coimbatore,11.070522,76.955555,814,MEDIUM,25,12.3
+D065,Selvam Reddy,"82, School Lane",Coimbatore,11.073689,76.997373,1503,MEDIUM,10,25.8
+D066,Balaji Patel,"62, School Lane",Coimbatore,11.032931,76.974611,3818,LOW,23,9.8
+D067,Senthil Raj,"97, School Lane",Coimbatore,11.076463,76.989213,3354,MEDIUM,5,17.6
+D068,Sathya Reddy,"44, Nehru Rd",Coimbatore,10.953394,76.953765,2513,MEDIUM,5,18.3
+D069,Meena Iyer,"98, Gandhi St",Coimbatore,10.996521,76.966817,4150,LOW,20,16.0
+D070,Meena Subramaniam,"40, MG Road",Coimbatore,10.997546,76.961069,3273,MEDIUM,22,18.8
+D071,Geetha Pandian,"40, Nehru Rd",Coimbatore,11.020629,77.12376,2138,HIGH,11,11.4
+D072,Naveen Pillai,"36, MG Road",Coimbatore,11.038065,76.950818,2568,HIGH,11,10.7
+D073,Sathya Subramaniam,"36, 1st Cross St",Coimbatore,11.067226,77.023546,696,MEDIUM,14,24.6
+D074,Janani Devi,"61, School Lane",Coimbatore,11.005964,77.018185,3858,MEDIUM,10,33.8
+D075,Harish Devi,"10, MG Road",Coimbatore,11.040154,76.908411,689,HIGH,9,28.5
+D076,Meena Iyer,"78, MG Road",Coimbatore,10.967895,76.954231,2098,MEDIUM,17,16.0
+D077,Ganesh Das,"80, 1st Cross St",Coimbatore,11.014841,77.046886,1062,HIGH,25,7.8
+D078,Meena Pillai,"21, 1st Cross St",Coimbatore,11.005838,77.020832,3596,MEDIUM,24,16.7
+D079,Nithya Subramaniam,"59, 2nd Main Rd",Coimbatore,11.020811,76.962248,2162,MEDIUM,25,20.8
+D080,Deepa Murugan,"20, Nehru Rd",Coimbatore,11.041836,77.005597,1415,HIGH,6,6.2
+D081,Aravind Das,"60, Nehru Rd",Coimbatore,10.980739,76.949026,3547,MEDIUM,21,19.1
+D082,Meena Patel,"42, MG Road",Coimbatore,10.999638,77.048912,2301,HIGH,7,8.4
+D083,Praveen Das,"87, Nehru Rd",Coimbatore,11.017213,77.027993,579,HIGH,20,18.4
+D084,Balaji Pillai,"105, School Lane",Coimbatore,11.014951,77.048974,997,MEDIUM,16,14.6
+D085,Suresh Pillai,"37, Temple Rd",Coimbatore,10.955277,76.952099,550,MEDIUM,7,11.4
+D086,Anitha Nadar,"1, Church St",Coimbatore,10.963839,76.954199,4034,MEDIUM,6,7.0
+D087,Malathi Reddy,"27, Nehru Rd",Coimbatore,11.077007,77.02716,1323,MEDIUM,19,30.9
+D088,Anitha Kumar,"31, Anna Nagar",Coimbatore,10.99257,76.974742,2795,MEDIUM,5,19.6
+D089,Nithya Devi,"107, Anna Nagar",Coimbatore,11.026383,77.020879,4332,LOW,14,18.1
+D090,Selvam Reddy,"71, Anna Nagar",Coimbatore,11.042684,76.9059,3392,HIGH,24,18.0
+D091,Vijay Raj,"54, Market St",Coimbatore,11.03642,76.94264,4409,MEDIUM,5,10.3
+D092,Sujatha Das,"20, School Lane",Coimbatore,10.981982,76.949834,4217,MEDIUM,15,19.5
+D093,Dinesh Gounder,"90, Gandhi St",Coimbatore,10.976926,76.930914,3387,HIGH,18,2.0
+D094,Harish Nadar,"106, Anna Nagar",Coimbatore,11.041177,76.949619,4307,HIGH,9,17.8
+D095,Saranya Devi,"68, School Lane",Coimbatore,11.061987,76.972045,375,LOW,9,14.6
+D096,Lakshmi Raj,"44, MG Road",Coimbatore,11.027512,76.981507,3506,LOW,7,29.9
+D097,Naveen Nadar,"114, School Lane",Coimbatore,11.087266,76.992029,544,MEDIUM,7,8.6
+D098,Uma Iyer,"13, 2nd Main Rd",Coimbatore,11.013948,77.018944,3884,HIGH,14,31.7
+D099,Vignesh Rajan,"19, Gandhi St",Coimbatore,11.014194,76.956997,3625,MEDIUM,10,6.4
+D100,Malathi Nadar,"117, MG Road",Coimbatore,11.028915,77.022853,1422,HIGH,19,22.5
